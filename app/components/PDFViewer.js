@@ -13,7 +13,7 @@ export default function PDFViewer({ pageNumber }) {
     async function loadPDF() {
       try {
         const pdfjsLib = await import('pdfjs-dist')
-        pdfjsLib.GlobalWorkerOptions.workerSrc = `//cdnjs.cloudflare.com/ajax/libs/pdf.js/${pdfjsLib.version}/pdf.worker.min.mjs`
+        pdfjsLib.GlobalWorkerOptions.workerSrc = '/pdf.worker.mjs'
 
         const loadingTask = pdfjsLib.getDocument('/document.pdf')
         pdfDoc = await loadingTask.promise
