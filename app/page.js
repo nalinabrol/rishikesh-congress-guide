@@ -1,4 +1,12 @@
 export default function Home() {
+  const pages = [
+    { url: '/local-attractions', title: 'Local Attractions of Rishikesh' },
+    { url: '/spiritual-sites', title: 'Religious & Spiritual Sites' },
+    { url: '/adventure-activities', title: 'Adventure Activities' },
+    { url: '/restaurants-and-cafes', title: 'Restaurants & Cafes' },
+    { url: '/activities-and-sightseeing', title: 'Activities & Sightseeing' }
+  ]
+
   return (
     <div style={{
       display: 'flex',
@@ -7,21 +15,30 @@ export default function Home() {
       justifyContent: 'center',
       minHeight: '100vh',
       color: 'white',
-      fontFamily: 'system-ui, -apple-system, sans-serif'
+      fontFamily: 'system-ui, -apple-system, sans-serif',
+      padding: '2rem'
     }}>
-      <h1>PDF Viewer</h1>
-      <div style={{ marginTop: '2rem' }}>
-        {[5, 6, 7, 8, 9].map(page => (
-          <div key={page} style={{ margin: '0.5rem' }}>
+      <h1>AIIMS & PSA Rishikesh Congress 2025</h1>
+      <h2 style={{ fontSize: '1.2rem', fontWeight: 'normal', marginTop: '0.5rem' }}>
+        Visitor Guide
+      </h2>
+      <div style={{ marginTop: '2rem', maxWidth: '600px' }}>
+        {pages.map(({ url, title }) => (
+          <div key={url} style={{ margin: '1rem 0' }}>
             <a
-              href={`/page${page}`}
+              href={url}
               style={{
                 color: '#4a9eff',
                 textDecoration: 'none',
-                fontSize: '1.2rem'
+                fontSize: '1.2rem',
+                display: 'block',
+                padding: '0.75rem',
+                backgroundColor: 'rgba(74, 158, 255, 0.1)',
+                borderRadius: '8px',
+                transition: 'background-color 0.2s'
               }}
             >
-              View Page {page}
+              {title}
             </a>
           </div>
         ))}

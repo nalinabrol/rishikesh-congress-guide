@@ -1,6 +1,6 @@
 export const metadata = {
-  title: 'PDF Viewer',
-  description: 'View PDF pages',
+  title: 'AIIMS & PSA Rishikesh Congress 2025 - Visitor Guide',
+  description: 'Guide to attractions, spiritual sites, adventure activities, restaurants and sightseeing in Rishikesh for AIIMS & PSA Congress attendees',
 }
 
 export default function RootLayout({ children }) {

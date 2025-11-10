@@ -1,5 +1,5 @@
 {
-  "name": "pdf-viewer-site",
+  "name": "rishikesh-congress-guide",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
@@ -7,10 +7,10 @@
     "build": "next build",
     "start": "next start"
   },
-  "keywords": [],
+  "keywords": ["rishikesh", "congress", "aiims", "psa", "visitor-guide"],
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "Visitor guide for AIIMS & PSA Rishikesh Congress 2025",
   "dependencies": {
     "next": "^16.0.1",
     "pdfjs-dist": "^5.4.394",
