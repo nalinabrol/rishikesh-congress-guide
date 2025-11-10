@@ -63,10 +63,9 @@ export default function PDFViewer({ pageNumber }) {
         color: 'white',
         fontFamily: 'system-ui, -apple-system, sans-serif'
       }}>
-        <a href="/" style={{ color: '#4a9eff', textDecoration: 'none', marginRight: '2rem' }}>
+        <a href="/" style={{ color: '#4a9eff', textDecoration: 'none' }}>
           &larr; Back to Index
         </a>
-        <span>Page {pageNumber}</span>
       </div>
 
       {loading && <p style={{ color: 'white' }}>Loading PDF...</p>}
